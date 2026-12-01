@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang - PINTAR-BEASISWA</title>
+    <link rel="stylesheet" href=".style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .about-hero {
+            background: linear-gradient(135deg, #73ABBC 0%, #77AFC0 100%);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .about-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .about-content {
+            padding: 5rem 0;
+        }
+        
+        .content-section {
+            max-width: 800px;
+            margin: 0 auto 4rem;
+        }
+        
+        .content-section h2 {
+            color: #333;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+        }
+        
+        .content-section p {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .content-section ul {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            padding-left: 2rem;
+        }
+        
+        .content-section li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .feature-item {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #F5D68B 0%, #E2DDB7 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+        }
+        
+        .feature-icon i {
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+        .feature-item h3 {
+            color: #333;
+            margin-bottom: 1rem;
+        }
+        
+        .stats-section {
+            background: linear-gradient(135deg, #F5D68B 0%, #E2DDB7 100%);
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+        
+        .stat-item h3 {
+            font-size: 2.5rem;
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-item p {
+            color: #555;
+            font-size: 1.1rem;
+        }
+        
+        .team-section {
+            padding: 4rem 0;
+            background: white;
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .team-member {
+            text-align: center;
+        }
+        
+        .member-avatar {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 1.5rem;
+            background: linear-gradient(135deg, #73ABBC 0%, #77AFC0 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+        }
+        
+        .member-info h3 {
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+        
+        .member-role {
+            color: #73ABBC;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        
+        .member-bio {
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        .cta-section {
+            padding: 5rem 0;
+            background: linear-gradient(135deg, #73ABBC 0%, #77AFC0 100%);
+            color: white;
+            text-align: center;
+        }
+        
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .cta-section p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            opacity: 0.9;
+        }
+        
+        @media (max-width: 768px) {
+            .about-hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .content-section {
+                padding: 0 1rem;
+            }
+            
+            .feature-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar container">
+            <div class="logo-container">
+                <img src="LOGO NEXTRE.png" alt="Logo PINTAR-BEASISWA" class="logo">
+                <a href="index.html" style="text-decoration: none;">
+                    <div class="logo-text">PINTAR-BEASISWA</div>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="home.html">Tentang</a></li>
+                <li><a href="search.html">Cari Beasiswa</a></li>
+                <li><a href="login.html" class="btn btn-secondary">Masuk</a></li>
+                <li><a href="register.html" class="btn btn-primary">Daftar Gratis</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about-hero">
+            <div class="container">
+                <h1>Tentang PINTAR-BEASISWA</h1>
+                <p>Mendemokratisasikan Akses Pendidikan Melalui Teknologi</p>
+            </div>
+        </section>
+
+        <section class="about-content">
+            <div class="container">
+                <div class="content-section">
+                    <h2>Visi Kami</h2>
+                    <p>Menciptakan ekosistem pendidikan yang inklusif di mana setiap pelajar Indonesia, terlepas dari latar belakang atau lokasi geografisnya, memiliki akses yang sama terhadap informasi dan peluang beasiswa yang dapat mengubah hidup mereka.</p>
+                </div>
+
+                <div class="content-section">
+                    <h2>Misi Kami</h2>
+                    <p>1. Mengumpulkan dan mengorganisir informasi beasiswa dari berbagai sumber terpercaya dalam satu platform yang mudah diakses.</p>
+                    <p>2. Mengembangkan sistem rekomendasi cerdas yang dapat menyesuaikan rekomendasi beasiswa dengan profil individu setiap pengguna.</p>
+                    <p>3. Menyediakan panduan dan alat yang membantu pelajar dalam proses pendaftaran beasiswa.</p>
+                    <p>4. Memastikan aksesibilitas platform bagi pelajar di daerah 3T melalui optimisasi teknologi dan kemitraan strategis.</p>
+                </div>
+
+                <div class="content-section">
+                    <h2>Nilai-Nilai Kami</h2>
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <h3>Inklusivitas</h3>
+                            <p>Kami percaya bahwa setiap pelajar berhak mendapatkan kesempatan yang sama dalam pendidikan, tanpa memandang latar belakang ekonomi atau geografis.</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <h3>Inovasi</h3>
+                            <p>Kami terus mengembangkan teknologi untuk menyederhanakan proses pencarian dan pendaftaran beasiswa.</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <h3>Integritas</h3>
+                            <p>Kami menjaga kepercayaan pengguna dengan menyediakan informasi yang akurat, terbaru, dan transparan.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-section">
+                    <h2>Dampak yang Kami Ciptakan</h2>
+                    <p>Sejak diluncurkan, PINTAR-BEASISWA telah membantu ribuan pelajar Indonesia menemukan dan mendaftar beasiswa yang sesuai dengan kebutuhan mereka. Kami bangga menjadi bagian dari perjalanan pendidikan mereka dan berkomitmen untuk terus memperluas jangkauan serta meningkatkan kualitas layanan kami.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <div class="container">
+                <h2 style="color: #333; margin-bottom: 3rem;">Dampak Kami dalam Angka</h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>10.000+</h3>
+                        <p>Pengguna Terdaftar</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <p>Beasiswa Aktif</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>45%</h3>
+                        <p>Pengguna dari Daerah 3T</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>85%</h3>
+                        <p>Tingkat Kepuasan Pengguna</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="team-section">
+            <div class="container">
+                <h2 style="text-align: center; color: #333; margin-bottom: 2rem;">Tim di Balik PINTAR-BEASISWA</h2>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="member-avatar">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="member-info">
+                            <h3>La Ode Muh. Fathir</h3>
+                            <p class="member-role">Ketua & Backend Developer</p>
+                            <p class="member-bio">Bertanggung jawab atas pengembangan logika sistem dan arsitektur aplikasi.</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-avatar">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="member-info">
+                            <h3>Eugenia V. Luna Prima Wanguwesio</h3>
+                            <p class="member-role">UI/UX Designer</p>
+                            <p class="member-bio">Mendesain pengalaman pengguna yang intuitif dan antarmuka yang menarik.</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-avatar">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <div class="member-info">
+                            <h3>Andi Fhaika Fiantika. AT</h3>
+                            <p class="member-role">Project Manager & Researcher</p>
+                            <p class="member-bio">Mengelola proyek dan melakukan riset untuk pengembangan platform.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <h2>Bergabunglah dengan Komunitas Kami</h2>
+                <p>Jadilah bagian dari revolusi akses pendidikan di Indonesia. Bersama, kita bisa menciptakan masa depan yang lebih cerah melalui pendidikan.</p>
+                <div style="display: flex; gap: 1rem; justify-content: center;">
+                    <a href="register.html" class="btn btn-secondary btn-large">
+                        <i class="fas fa-user-plus"></i> Daftar Sekarang
+                    </a>
+                    <a href="contact.html" class="btn btn-primary btn-large">
+                        <i class="fas fa-envelope"></i> Hubungi Kami
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <img src="LOGO NEXTRE.png" alt="Logo" class="logo" style="height: 40px;">
+                <p>PINTAR-BEASISWA © 2024 - Mendukung SDG 4: Pendidikan Berkualitas</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="home.html">Tentang</a></li>
+                <li><a href="contact.html">Kontak</a></li>
+                <li><a href="#">Privasi</a></li>
+                <li><a href="#">Syarat</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>

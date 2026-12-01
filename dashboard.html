@@ -1,30 +1,228 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Dashboard | PINTAR-Beasiswa</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - PINTAR-BEASISWA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-
 <body>
+    <header class="main-header">
+        <nav class="navbar container">
+            <div class="logo-container">
+                <img src="LOGO NEXTRE.png" alt="Logo PINTAR-BEASISWA" class="logo">
+                <div class="logo-text">PINTAR-BEASISWA</div>
+            </div>
+            <div class="user-menu">
+                <div class="user-info">
+                    <span class="user-name">John Doe</span>
+                    <div class="user-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+                <div class="dropdown-menu">
+                    <a href="dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+                    <a href="#"><i class="fas fa-user-cog"></i> Pengaturan Profil</a>
+                    <a href="#"><i class="fas fa-bell"></i> Notifikasi</a>
+                    <a href="index.html" class="logout"><i class="fas fa-sign-out-alt"></i> Keluar</a>
+                </div>
+            </div>
+        </nav>
+    </header>
 
-<header class="topbar">
-  <input class="search" placeholder="Cari beasiswa..." />
-</header>
+    <main class="dashboard-main">
+        <div class="container">
+            <div class="dashboard-layout">
+                <aside class="sidebar">
+                    <div class="sidebar-menu">
+                        <a href="dashboard.html" class="active">
+                            <i class="fas fa-home"></i> Beranda
+                        </a>
+                        <a href="search.html">
+                            <i class="fas fa-search"></i> Cari Beasiswa
+                        </a>
+                        <a href="#">
+                            <i class="fas fa-heart"></i> Favorit
+                        </a>
+                        <a href="#">
+                            <i class="fas fa-history"></i> Riwayat
+                        </a>
+                        <a href="#">
+                            <i class="fas fa-bell"></i> Pengingat
+                        </a>
+                        <a href="#">
+                            <i class="fas fa-file-alt"></i> Dokumen
+                        </a>
+                        <a href="#">
+                            <i class="fas fa-cog"></i> Pengaturan
+                        </a>
+                    </div>
+                </aside>
 
-<section class="grid">
-  <div class="beasiswa cocok">
-    KIP Kuliah<br>
-    <small>✓ Cocok</small>
-  </div>
+                <div class="dashboard-content">
+                    <div class="welcome-banner">
+                        <h1>Selamat Datang, <span class="user-highlight">John Doe</span>!</h1>
+                        <p>Kami telah menemukan <strong>15 beasiswa</strong> yang cocok untuk Anda</p>
+                    </div>
 
-  <div class="beasiswa hampir">
-    LPDP<br>
-    <small>IPK ≥ 3.5</small>
-  </div>
-</section>
+                    <div class="stats-cards">
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background-color: #73ABBC;">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>Beasiswa Cocok</h3>
+                                <p class="stat-number">15</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background-color: #F5D68B;">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>Batas Waktu Dekat</h3>
+                                <p class="stat-number">5</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background-color: #E2DDB7;">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>Sudah Daftar</h3>
+                                <p class="stat-number">3</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background-color: #77AFC0;">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>Favorit</h3>
+                                <p class="stat-number">8</p>
+                            </div>
+                        </div>
+                    </div>
 
+                    <div class="dashboard-section">
+                        <h2 class="section-title">Rekomendasi Untuk Anda</h2>
+                        <div class="scholarships-grid">
+                            <div class="scholarship-card">
+                                <div class="scholarship-header">
+                                    <span class="badge match-high">Cocok Tinggi</span>
+                                    <span class="deadline">H-7</span>
+                                </div>
+                                <h3>Beasiswa KIP Kuliah</h3>
+                                <p class="institution">Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi</p>
+                                <div class="scholarship-details">
+                                    <p><i class="fas fa-money-bill-wave"></i> Rp 2.400.000/semester</p>
+                                    <p><i class="fas fa-graduation-cap"></i> S1/D4 Semua Jurusan</p>
+                                </div>
+                                <div class="match-meter">
+                                    <div class="match-label">Kecocokan Profil: 95%</div>
+                                    <div class="meter-bar">
+                                        <div class="meter-fill" style="width: 95%"></div>
+                                    </div>
+                                </div>
+                                <button class="btn btn-primary">Lihat Detail</button>
+                            </div>
+
+                            <div class="scholarship-card">
+                                <div class="scholarship-header">
+                                    <span class="badge match-medium">Cocok Sedang</span>
+                                    <span class="deadline warning">H-3</span>
+                                </div>
+                                <h3>Beasiswa Bidikmisi</h3>
+                                <p class="institution">Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi</p>
+                                <div class="scholarship-details">
+                                    <p><i class="fas fa-money-bill-wave"></i> Rp 1.500.000/bulan</p>
+                                    <p><i class="fas fa-graduation-cap"></i> S1/D4 Terakreditasi A/B</p>
+                                </div>
+                                <div class="match-meter">
+                                    <div class="match-label">Kecocokan Profil: 85%</div>
+                                    <div class="meter-bar">
+                                        <div class="meter-fill" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                                <button class="btn btn-primary">Lihat Detail</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-section">
+                        <h2 class="section-title">Batas Waktu Mendekat ⏰</h2>
+                        <div class="deadline-list">
+                            <div class="deadline-item">
+                                <div class="deadline-info">
+                                    <h3>Beasiswa LPDP 2024</h3>
+                                    <p><i class="fas fa-clock"></i> Tutup dalam 3 hari</p>
+                                </div>
+                                <button class="btn btn-secondary">Daftar Sekarang</button>
+                            </div>
+                            <div class="deadline-item">
+                                <div class="deadline-info">
+                                    <h3>Beasiswa Yayasan Bina Nusantara</h3>
+                                    <p><i class="fas fa-clock"></i> Tutup dalam 5 hari</p>
+                                </div>
+                                <button class="btn btn-secondary">Daftar Sekarang</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-section">
+                        <h2 class="section-title">Aktivitas Terakhir</h2>
+                        <div class="activity-timeline">
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-search"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <p>Anda melihat detail <strong>Beasiswa KIP Kuliah</strong></p>
+                                    <span class="activity-time">2 jam yang lalu</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <p>Anda menambahkan <strong>Beasiswa LPDP</strong> ke favorit</p>
+                                    <span class="activity-time">1 hari yang lalu</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class="fas fa-file-upload"></i>
+                                </div>
+                                <div class="activity-content">
+                                    <p>Anda mengunggah dokumen pendaftaran untuk <strong>Beasiswa Bidikmisi</strong></p>
+                                    <span class="activity-time">2 hari yang lalu</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <img src="LOGO NEXTRE.png" alt="Logo" class="logo" style="height: 40px;">
+                <p>PINTAR-BEASISWA © 2024 - Dashboard Pribadi</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="home.html">Tentang</a></li>
+                <li><a href="contact.html">Bantuan</a></li>
+                <li><a href="#">Privasi</a></li>
+            </ul>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <script src="dashboard.js"></script>
+    
 </body>
 </html>
