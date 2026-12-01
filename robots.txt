@@ -1,6 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /config/
-Disallow: /admin/
-
-Sitemap: https://antologi.fadli.asia/nama_kelompok_anda/sitemap.xml
